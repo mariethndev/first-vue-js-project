@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+
+ <!-- 
+    ici c'est la div principale qui contient l'application 
+    id="app" = c’est le nom de la div et que Vue va utiliser pour mettre son application dedans.
+    {{ message }} = zone où Vue affiche le texte contenu dans la variable message.
+    Ici, Vue va remplacer {{ message }} par "Hello Vue!".
+ -->
+<div id="app">{{ message }}</div>
+
+<script>
+  const { createApp, ref } = Vue
+
+  createApp({
+    setup() {
+      const message = ref('Hello Vue!')
+      return {
+        message
+      }
+    }
+  }).mount('#app')
+</script> 
+    
+</body>
+</html>
